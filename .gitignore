@@ -1,0 +1,4 @@
+build/
+pkg/
+config.bat
+node_modules
